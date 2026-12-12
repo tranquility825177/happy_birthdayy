@@ -48,9 +48,12 @@
 </section>
 <section id="memories">
   <h2>Our little scrapbook</h2>
-  <p class="hint">Drag the photos around. Tap one to flip it.</p>
+  <p class="hint" id="memHint">Tap a photo to flip it. Tap again to see the next one.</p>
   <div id="board"></div>
-  <button class="btn" data-go="letter">I have a letter for you</button>
+  <p class="hint" id="count"></p>
+  <button class="btn ghost glass" id="flipNext">Flip it</button>
+  <button class="link" id="again2" hidden>See them all again</button>
+  <button class="btn" id="memNext" data-go="letter" hidden>I have a letter for you</button>
 </section>
 <section id="letter">
   <h2 id="letterTitle">A letter for you</h2>

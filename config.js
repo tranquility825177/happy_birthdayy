@@ -3,15 +3,22 @@ window.CONFIG = {
   name: "Bestie",
   from: "Your online friend",
 
-  // Polaroids. "note" is the secret message on the back. Add or remove lines freely.
+  // Memories: shown as a stack. She taps a card to flip it (the "note" is on the back),
+  // taps again and it goes away to reveal the next one. Add or remove lines freely.
+  // For a VIDEO, just point "file" at an .mp4 / .webm / .mov (e.g. "photos/clip.mp4").
+  // Videos play on the front of the card (muted at first, with a speaker button for sound).
   photos: [
-    { file: "photos/1.jpg", caption: "You", note: "Still the best thing on my screen." },
-    { file: "photos/2.jpg", caption: "Still you", note: "Never change that smile." },
-    { file: "photos/3.jpg", caption: "My favourite one", note: "Put an inside joke here." },
-    { file: "photos/moon.jpg", caption: "Moon", note: "Quietly bright, even from far away. That's you." }
+    { file: "photos/1.png", caption: "*", note: "Thought You should remember this cute fellow first." },
+    { file: "photos/2.png", caption: "You", note: "How that assamese old morning feels like" },
+    { file: "photos/3.png", caption: "Still you", note: "This was so cuteeee (╥﹏╥)(╥﹏╥)" },
+    { file: "photos/clip.mp4", caption: "A little moment", note: "This video had something, just felt cute though (˃̣̣̥ᯅ˂̣̣̥)" },
+    { file: "photos/4.png", caption: "Laddu Jiiii", note: "Ofcourse how can you miss him? :)" },
+    { file: "photos/5.png", caption: "Again You", note: "Always keep smiling this like!" },
+    { file: "photos/6.png", caption: "My favourite one", note: "Gullabo lag rhi thi, Yellow dress mae (╥﹏╥)." },
+    { file: "photos/moon.avif", caption: "Moon", note: "Quietly bright, even from far away. That's you." }
   ],
   // The picture beside the cat on the last page
-  lastPhoto: { file: "photos/last.jpg", caption: "The birthday girl" },
+  lastPhoto: { file: "photos/last.png", caption: "The birthday girl" },
 
   // THE LETTER: paste anything between the two backticks ` `.
   // Any length works. Leave an empty line to start a new paragraph.
