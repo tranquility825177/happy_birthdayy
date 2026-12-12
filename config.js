@@ -3,12 +3,12 @@ window.CONFIG = {
   name: "Bestie",
   from: "Your online friend",
 
-  // Her photos, in order. Put the files in the photos folder. Add or remove lines freely.
+  // Polaroids. "note" is the secret message on the back. Add or remove lines freely.
   photos: [
-    { file: "photos/1.jpg", caption: "You" },
-    { file: "photos/2.jpg", caption: "Still you" },
-    { file: "photos/3.jpg", caption: "My favourite one" },
-    { file: "photos/moon.jpg", caption: "And then there's the moon. Quietly bright, even from far away. That's you." }
+    { file: "photos/1.jpg", caption: "You", note: "Still the best thing on my screen." },
+    { file: "photos/2.jpg", caption: "Still you", note: "Never change that smile." },
+    { file: "photos/3.jpg", caption: "My favourite one", note: "Put an inside joke here." },
+    { file: "photos/moon.jpg", caption: "Moon", note: "Quietly bright, even from far away. That's you." }
   ],
   // The picture beside the cat on the last page
   lastPhoto: { file: "photos/last.jpg", caption: "The birthday girl" },

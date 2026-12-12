@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>A birthday surprise for you</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="sky" aria-hidden="true"></div>
+<canvas id="fx" aria-hidden="true"></canvas>
+<header><div id="dots" aria-hidden="true"></div><button id="music" class="glass" aria-pressed="false">♪ Music off</button></header>
+<main>
+<section id="intro" class="on">
+  <p class="script">A little something for <span class="name"></span></p>
+  <button id="env" class="envelope" aria-label="Open the envelope">
+    <span class="e-back"></span>
+    <span class="e-card"><span class="half top"><b>HAPPY</b></span><span class="half bot"><b>BIRTHDAY!!</b></span></span>
+    <span class="e-front"></span><span class="e-flap"></span>
+    <img class="e-seal" src="img/seal.png" alt=""><img class="e-bow" src="img/bow.png" alt="">
+  </button>
+  <p class="hint" id="introHint">Tap the envelope</p>
+</section>
+<section id="ask">
+  <div class="stage"><p class="bubble glass" id="bubble">Hi! I made something for you</p><img class="cat" id="cat" src="img/cat-happy.png" alt="Cat making a paw heart"></div>
+  <p class="hey">HEY <span class="name"></span>!!</p>
+  <h1>HAPPY BIRTHDAY!!</h1>
+  <p class="script">I made something for you</p>
+  <p class="thin">Do you want to see it?</p>
+  <div class="row"><button class="btn" id="yes">Yes</button><button class="btn" id="no">No</button></div>
+</section>
+<section id="angry">
+  <div class="stage"><p class="bubble glass">HOW DARE YOU!!!</p><img class="cat shake" src="img/cat-angry.png" alt="Very offended cat"></div>
+  <p class="script">I spent ages on this...</p>
+  <div class="row"><button class="btn ghost glass" data-go="ask">Click back</button><button class="btn" data-go="cake">Fine, show me</button></div>
+</section>
+<section id="cake">
+  <h2>Make a wish</h2>
+  <p class="hint" id="cakeHint">Tap each flame, or blow into your mic</p>
+  <div class="cake"><img src="img/cake.png" alt="Two-tier birthday cake" width="700" height="532"><div id="candles"></div></div>
+  <button class="link" id="mic">Use my microphone to blow</button>
+</section>
+<section id="balloons">
+  <h2>Pop them all</h2>
+  <p class="hint">Each balloon is hiding something about you</p>
+  <div id="pops"></div>
+  <button class="btn next" data-go="memories" hidden>There's more</button>
+</section>
+<section id="memories">
+  <h2>Our little scrapbook</h2>
+  <p class="hint">Drag the photos around. Tap one to flip it.</p>
+  <div id="board"></div>
+  <button class="btn" data-go="letter">I have a letter for you</button>
+</section>
+<section id="letter">
+  <h2 id="letterTitle">A letter for you</h2>
+  <button id="sealed" class="glass" aria-label="Unfold the letter"><i></i><img src="img/seal.png" alt=""></button>
+  <p class="hint" id="letterHint">Tap the seal to unfold</p>
+  <article id="paper" class="glass" hidden><h3>Dear <span class="name"></span>,</h3><div id="body"></div><p class="sign">With love,<br><span id="from"></span></p></article>
+  <button class="link" id="skip" hidden>Show the whole letter</button>
+  <button class="btn next" data-go="notes" hidden>One more thing</button>
+</section>
+<section id="notes">
+  <h2>Open when…</h2>
+  <p class="hint">Come back to these any time you need them</p>
+  <div id="cards"></div>
+  <div id="note" hidden role="dialog" aria-modal="true"><div class="card glass"><h3></h3><p></p><button class="btn" id="close">Close</button></div></div>
+  <button class="btn" data-go="end">Last one</button>
+</section>
+<section id="end">
+  <div class="pair">
+    <div class="stage"><p class="bubble glass" id="bubbleEnd">Happy birthday!!</p><img class="cat" src="img/cat-happy.png" alt="Cat making a paw heart"></div>
+    <figure class="frame"><div class="pic" id="lastPic"></div><figcaption id="lastCap"></figcaption></figure>
+  </div>
+  <h1>HAPPY BIRTHDAY, <span class="name"></span></h1>
+  <p class="script">Far away, but always wishing you well</p>
+  <div class="row"><button class="btn" id="boom">More confetti</button><button class="btn ghost glass" id="again">Watch again</button></div>
+</section>
+</main>
+<script src="config.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
