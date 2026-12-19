@@ -171,3 +171,17 @@ section{padding-bottom:calc(48px + env(safe-area-inset-bottom));padding-left:max
 #flipNext{min-width:160px}
 @media(prefers-reduced-motion:reduce){.polaroid{transition:none!important}}
 .back{background:linear-gradient(135deg,#fffffff0,#ffe9ecd9),#fff4ee}
+
+/* Finale video: fills the whole screen */
+#finale.on{position:fixed;inset:0;padding:0;gap:0;background:#000;animation:fade 1.2s ease both}
+@keyframes fade{from{opacity:0}}
+#finalVid{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;cursor:pointer}
+#finalPlay{z-index:2}
+#finale .row{position:absolute;left:50%;translate:-50% 0;bottom:calc(32px + env(safe-area-inset-bottom));z-index:2;display:grid;grid-template-columns:1fr 1fr;gap:12px;width:min(360px,calc(100% - 32px));margin:0}
+#finale .row .btn{width:100%;min-width:0;padding:0 8px;border-radius:24px}
+
+/* candles follow the curve of the cake top */
+.cake{container-type:inline-size}
+.candle:nth-child(1),.candle:nth-child(5){translate:0 -1.6cqw}
+.candle:nth-child(2),.candle:nth-child(4){translate:0 .9cqw}
+.candle:nth-child(3){translate:0 2.2cqw}

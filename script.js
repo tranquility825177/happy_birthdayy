@@ -60,7 +60,7 @@ if(!calm){addEventListener('pointermove',e=>par(e.clientX/innerWidth-.5,e.client
 addEventListener('deviceorientation',e=>{if(e.gamma!=null)par(clamp(e.gamma/45,-.5,.5),clamp((e.beta-45)/90,-.5,.5))})}
 
 // Scenes
-const steps=['intro','ask','cake','balloons','memories','letter','notes','end'];
+const steps=['intro','ask','cake','balloons','memories','letter','notes','end','finale'];
 steps.forEach(()=>$('#dots').append(el('i')));
 let cakeOn=false,boardDone=false;
 function go(id){
@@ -70,8 +70,25 @@ function go(id){
   if(id==='ask')resetAsk();
   if(id==='memories'){if(!boardDone){boardDone=true;restack()}else sync()}else muteAll()
   if(id==='end')fireworks();
+  finale(id==='finale');
 }
 $$('[data-go]').forEach(b=>b.onclick=()=>go(b.dataset.go));
+
+// Last page: the video, with its own sound. Must start from a tap, or phones block the audio.
+const fv=$('#finalVid');fv.src=innerWidth>innerHeight&&C.finalVideoWide||C.finalVideo;let musicBefore=false,inFinale=false;
+function startFinal(){
+  $('#finalRow').hidden=true;$('#finalPlay').hidden=true;fv.muted=false;
+  const p=fv.play();p&&p.catch(()=>{if(inFinale)$('#finalPlay').hidden=false});
+}
+function finale(on){
+  if(on===inFinale)return;inFinale=on;$('#music').hidden=on;
+  if(on){musicBefore=playing;music(false);bits=[];fv.currentTime=0;startFinal()}
+  else{fv.pause();if(musicBefore)music(true)}
+}
+fv.onended=()=>$('#finalRow').hidden=false;
+fv.onclick=()=>{if(fv.paused)startFinal();else{fv.pause();$('#finalPlay').hidden=false}};
+$('#finalPlay').onclick=startFinal;$('#replay').onclick=startFinal;
+document.addEventListener('visibilitychange',()=>{if(document.hidden&&inFinale&&!fv.paused){fv.pause();$('#finalPlay').hidden=false}});
 
 // Envelope intro
 let opening=false;

@@ -20,6 +20,10 @@ window.CONFIG = {
   // The picture beside the cat on the last page
   lastPhoto: { file: "photos/last.png", caption: "The birthday girl" },
 
+  // The very last page: a full-screen video with sound
+  finalVideo: "photos/finale.mp4",       // phones
+  finalVideoWide: "photos/finale-wide.mp4", // laptops
+
   // THE LETTER: paste anything between the two backticks ` `.
   // Any length works. Leave an empty line to start a new paragraph.
   letter: `Another year of you, and I still can't believe my luck.
