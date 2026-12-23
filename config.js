@@ -1,17 +1,14 @@
 // EDIT THIS FILE to make it hers. Keep the quotes, backticks and commas.
 window.CONFIG = {
   name: "Bhaswatiiiii!",
-  from: "Someone, ur well wisher!",
+  from: "Some Random XYZ!",
 
   // Memories: shown as a stack. She taps a card to flip it (the "note" is on the back),
   // taps again and it goes away to reveal the next one. Add or remove lines freely.
-  // For a VIDEO, just point "file" at an .mp4 / .webm / .mov (e.g. "photos/clip.mp4").
-  // Videos play on the front of the card (muted at first, with a speaker button for sound).
   photos: [
-    { file: "photos/1.png", caption: "*", note: "Thought You should remember this cute fellow first." },
+    { file: "photos/1.png", caption: "Little cutie", note: "Thought You should remember this cute fellow first." },
     { file: "photos/2.png", caption: "You", note: "How that assamese old morning feels like" },
     { file: "photos/3.png", caption: "Still you", note: "This was so cuteeee (╥﹏╥)(╥﹏╥)" },
-    { file: "photos/clip.mp4", caption: "A little moment", note: "This video had something (˃̣̣̥ᯅ˂̣̣̥)" },
     { file: "photos/4.png", caption: "Laddu Jiiii", note: "Ofcourse how can you miss him? :)" },
     { file: "photos/5.png", caption: "Again You", note: "Always keep smiling this like!" },
     { file: "photos/6.png", caption: "My favourite one", note: "Gullabo lag rhi thi, Yellow dress mae (╥﹏╥)." },
@@ -20,19 +17,17 @@ window.CONFIG = {
   // The picture beside the cat on the last page
   lastPhoto: { file: "photos/last.png", caption: "The birthday girl" },
 
-  // The very last page: a full-screen video with sound
-  finalVideo: "photos/finale.mp4",       // phones
-  finalVideoWide: "photos/finale-wide.mp4", // laptops
-
   // THE LETTER: paste anything between the two backticks ` `.
   // Any length works. Leave an empty line to start a new paragraph.
-  letter: `Another year of you, and I still can't believe my luck.
+  letter: `Another year of you, and I'm genuinely glad I got to know you.
 
-We may only know each other through a screen, but you've made so many ordinary days feel lighter.
+It's been really nice having someone to share random conversations, silly jokes, and all sorts of nonsense with. Your stickers have honestly made my days a little better more times than you probably realise. And your never-ending desperation for sleep and kiba khaam is just too adorable to ignore. Not to forget the way you randomly start chanting about the most unexpected things. Those little things are what make you, well, you!
 
-Thank you for the late replies, the long chats, and for listening even from far away.
+A big thank you for being such a good friend and for all the little moments, conversations, and laughs we've shared. Even though we know each other through a screen, I'm glad we've managed to build a friendship that I genuinely appreciate.
 
-I hope this year is as kind to you as you are to everyone else.`,
+I hope this year brings you lots of happiness, good health, new experiences, and success in whatever you choose to do. All the best for everything ahead. May things work out in your favour, and may you get closer to all the things you've been hoping for.
+
+Have a wonderful birthday. You deserve a good one! `,
 
   // One note per balloon
   reasons: ["Your messages make my day", "Your nonsense is my favourite", "You're effortlessly yourself",
